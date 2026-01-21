@@ -48,7 +48,7 @@ async def duck(ctx):
 @bot.command()
 async def salud(ctx):
     tips = [
-        "Incluye msss frutas y vegetals en tus comidas diarias.",
+        "Incluye mas frutas y vegetals en tus comidas diarias.",
         "Toma agua regularmente durante el día.",
         "Realiza caminatas de 20–30 minutos para mantenerte activo.",
         "Evita saltarte comidas para mantener tu energía estable.",
